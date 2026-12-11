@@ -36,3 +36,5 @@ c: 2
 d: 9
 ```
 ## Result
+Thus, the Python program to perform comparison and arithmetic operations on Boolean values was written and executed successfully, and the output was verified.
+
