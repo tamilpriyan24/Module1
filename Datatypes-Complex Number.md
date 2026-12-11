@@ -32,3 +32,6 @@ Real part: 3.0
 Imaginary part: 5.0
 ```
 ## Result
+Thus, the Python program to create a complex number from two integers and print its real and imaginary parts was written and executed successfully, and the output was verified.
+
+
